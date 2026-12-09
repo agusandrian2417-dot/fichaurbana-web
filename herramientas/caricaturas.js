@@ -16,6 +16,10 @@ const LISTA = [
   ["almighty", "almighty", "senalar_cam", "enojado"],
   ["badbunny", "badbunny", "parado", "neutral"],
   ["jbalvin", "jbalvin", "parado", "sonrisa"],
+  ["tekashi", "tekashi", "burla", "burla"],
+  ["daddyyankee", "daddyyankee", "parado", "serio"],
+  ["mireddys", "mireddys", "cruzado", "serio"],
+  ["feid", "feid", "parado", "neutral"],
 ];
 const out = path.resolve(__dirname, "../img");
 for (const [nom, ficha, pose, expr] of LISTA) {
