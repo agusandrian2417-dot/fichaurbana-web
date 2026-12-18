@@ -89,6 +89,7 @@ img { display: block; max-width: 100%; }
 .tarifa dt { font-weight: 700; font-stretch: 104%; }
 .tarifa dd { grid-row: span 2; align-self: center; font-weight: 900; font-stretch: 118%; font-size: 22px; color: var(--cinta); white-space: nowrap; }
 .tarifa .det { grid-column: 1; font-size: 14px; color: var(--humo); }
+.tarifa.destacada { background: color-mix(in srgb, var(--cinta) 12%, transparent); }
 .regla-promo { margin-top: 16px; padding: 14px 16px; border: 2px dashed var(--raya); border-radius: 12px; font-size: 15px; color: var(--humo); }
 .regla-promo b { color: var(--tiza); }
 
